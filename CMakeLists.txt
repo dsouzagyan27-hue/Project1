@@ -9,6 +9,8 @@ if (POLICY CMP0141)
     )
 endif()
 
+set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
+
 project(Project1 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)

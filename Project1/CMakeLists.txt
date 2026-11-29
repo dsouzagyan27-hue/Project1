@@ -25,4 +25,8 @@ add_custom_command(TARGET Project1 POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy_directory
         "${CMAKE_CURRENT_SOURCE_DIR}/Resources"
         "$<TARGET_FILE_DIR:Project1>/Resources"
+
+    COMMAND ${CMAKE_COMMAND} -E copy_directory
+        "${CMAKE_CURRENT_SOURCE_DIR}/headers"
+        "$<TARGET_FILE_DIR:Project1>/headers"
 )
