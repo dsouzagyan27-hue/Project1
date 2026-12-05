@@ -30,3 +30,5 @@ add_custom_command(TARGET Project1 POST_BUILD
         "${CMAKE_CURRENT_SOURCE_DIR}/headers"
         "$<TARGET_FILE_DIR:Project1>/headers"
 )
+
+set_property(TARGET Project1 PROPERTY MSVC_INCREMENTAL OFF)
